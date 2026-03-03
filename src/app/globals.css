@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --charcoal-950: #0d0d0c;
+  --charcoal-900: #1a1a18;
+  --gold-500: #d4a83b;
+}
+
+body {
+  background-color: var(--charcoal-950);
+  color: #e3e3e0;
+}
